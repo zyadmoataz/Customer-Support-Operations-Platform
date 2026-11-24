@@ -9,8 +9,8 @@
 A multi-role enterprise support-ticketing ecosystem pairing two distinct frontends on a shared **Supabase PostgreSQL** backend: a **React 19 Customer Portal** for submitting and tracking tickets, and an **Angular 18 Staff Workspace** for triage, SLA resolution, and manager QA audits. Access rules are enforced directly in the database via **Row-Level Security (RLS)** and role-checked `PL/pgSQL` stored procedures—never relying solely on UI checks.
 
 **Live Demos:**
-- **Support Workspace (Angular 18):** [https://customer-support-operations-platfor.vercel.app/login](https://customer-support-operations-platfor.vercel.app/login)
-- **Customer Portal (React 19):** [https://customer-support-operations-platfor.vercel.app/support/login](https://customer-support-operations-platfor.vercel.app/support/login)
+- **Support Workspace (Angular 18):** [https://customer-service-ticketing-system.vercel.app/support/login](https://customer-service-ticketing-system.vercel.app/support/login)
+- **Customer Portal (React 19):** [https://customer-service-ticketing-system.vercel.app/login](https://customer-service-ticketing-system.vercel.app/login)
 
 ---
 
