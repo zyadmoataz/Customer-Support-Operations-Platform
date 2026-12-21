@@ -8,6 +8,14 @@
 
 A multi-role enterprise support-ticketing ecosystem pairing two distinct frontends on a shared **Supabase PostgreSQL** backend: a **React 19 Customer Portal** for submitting and tracking tickets, and an **Angular 18 Staff Workspace** for triage, SLA resolution, and manager QA audits. Access rules are enforced directly in the database via **Row-Level Security (RLS)** and role-checked `PL/pgSQL` stored procedures—never relying solely on UI checks.
 
+### In 60 seconds
+
+- **What it is:** a support-ticketing platform built as two apps on one Supabase PostgreSQL schema: a React 19 customer portal and an Angular 18 staff workspace.
+- **Problem it solves:** customers and support staff need the same tickets with different permissions, so internal notes and QA scores are kept out of customer queries by database Row-Level Security rather than by UI checks.
+- **Worth seeing:** `customer-portal/src/api/tickets.ts` (server-side pagination, URL-synced filters), `support-workspace/src/app/components/ticket-detail-modal` (public replies and internal notes in one thread), `support-workspace/src/app/components/manager-panel` (QA ratings, staff onboarding and deactivation).
+- **Run it:** `npm run install-deps`, then `npm --prefix customer-portal run dev` and `npm --prefix support-workspace start`. Both apps read Supabase credentials from env files.
+- **Live:** customer portal and staff workspace links below.
+
 **Live Demos:**
 - **Support Workspace (Angular 18):** [https://customer-service-ticketing-system.vercel.app/support/login](https://customer-service-ticketing-system.vercel.app/support/login)
 - **Customer Portal (React 19):** [https://customer-service-ticketing-system.vercel.app/login](https://customer-service-ticketing-system.vercel.app/login)
