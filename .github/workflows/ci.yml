@@ -1,0 +1,105 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  portal:
+    name: Customer portal - lint, test, build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: customer-portal
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: customer-portal/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+        env:
+          # Build-time placeholders: the bundle only needs them to exist.
+          VITE_SUPABASE_URL: https://ci-placeholder.supabase.co
+          VITE_SUPABASE_ANON_KEY: ci-placeholder-key
+
+  workspace:
+    name: Support workspace - build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: support-workspace
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: support-workspace/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+  database:
+    name: Schema, RLS and RPC tests
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: csop
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: csop
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stand in for the Supabase-managed auth, storage and roles
+        run: psql -v ON_ERROR_STOP=1 -f supabase/tests/local_supabase_shim.sql
+
+      - name: Apply migrations
+        run: |
+          for file in supabase/migrations/*.sql; do
+            echo "applying $file"
+            psql -v ON_ERROR_STOP=1 -f "$file"
+          done
+
+      - name: Load the demo seed
+        run: psql -v ON_ERROR_STOP=1 -f supabase/seed.sql
+
+      - name: Assert the access model
+        run: psql -v ON_ERROR_STOP=1 -f supabase/tests/schema_test.sql
