@@ -39,17 +39,13 @@ if (!fs.existsSync(reactEnvPath)) {
 }
 
 // 2. Ensure dependencies are installed in subdirectories if missing
-const reactNodeModules = path.join(rootDir, 'customer-portal', 'node_modules')
-if (!fs.existsSync(reactNodeModules)) {
-  console.log('\n📦 Installing Customer Portal dependencies...')
-  execSync('npm --prefix customer-portal install', { cwd: rootDir, stdio: 'inherit' })
-}
+// Always reconcile dependencies. A cached node_modules from an older commit can be
+// missing packages added later (this is what broke the build when vitest was added).
+console.log('\n📦 Installing Customer Portal dependencies...')
+execSync('npm --prefix customer-portal install --no-audit --no-fund', { cwd: rootDir, stdio: 'inherit' })
 
-const angularNodeModules = path.join(rootDir, 'support-workspace', 'node_modules')
-if (!fs.existsSync(angularNodeModules)) {
-  console.log('\n📦 Installing Support Workspace dependencies...')
-  execSync('npm --prefix support-workspace install', { cwd: rootDir, stdio: 'inherit' })
-}
+console.log('\n📦 Installing Support Workspace dependencies...')
+execSync('npm --prefix support-workspace install --no-audit --no-fund', { cwd: rootDir, stdio: 'inherit' })
 
 // 3. Clean root dist
 if (fs.existsSync(distDir)) {
