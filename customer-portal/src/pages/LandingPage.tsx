@@ -4,7 +4,6 @@ import { PlatformPreview } from '@/components/Landing/PlatformPreview'
 import { FeatureBento } from '@/components/Landing/FeatureBento'
 import { LiveMetrics } from '@/components/Landing/LiveMetrics'
 import { TestimonialsSection } from '@/components/Landing/TestimonialsSection'
-import { PricingSection } from '@/components/Landing/PricingSection'
 import { FaqSection } from '@/components/Landing/FaqSection'
 import { CtaBanner } from '@/components/Landing/CtaBanner'
 import { LandingFooter } from '@/components/Landing/LandingFooter'
@@ -19,7 +18,6 @@ export function LandingPage() {
         <FeatureBento />
         <LiveMetrics />
         <TestimonialsSection />
-        <PricingSection />
         <FaqSection />
         <CtaBanner />
       </main>

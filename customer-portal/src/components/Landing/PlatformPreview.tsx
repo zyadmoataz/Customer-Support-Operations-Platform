@@ -27,10 +27,14 @@ export function PlatformPreview() {
               <span>Interactive Command Center Preview</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-text-primary tracking-tight">
-              Live Support Operations Dashboard
+              Support Operations Dashboard
             </h2>
             <p className="text-xs sm:text-sm text-text-tertiary mt-1">
               Simulate real-world customer triage, agent workflows, and managerial SLA compliance.
+            </p>
+            <p className="inline-flex items-center gap-1.5 mt-2 text-[11px] font-semibold text-state-warning">
+              <span className="w-1.5 h-1.5 rounded-full bg-state-warning" />
+              Demo workspace: the tickets and accounts are seeded sample data.
             </p>
           </div>
 
@@ -63,42 +67,42 @@ export function PlatformPreview() {
           </div>
         </div>
 
-        {/* Live Operational Telemetry Cards */}
+        {/* What the panel shows - capability labels, no invented figures */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 my-6">
           <div className="p-4 sm:p-5 rounded-2xl bg-brand-surface/80 border border-brand-border hover:-translate-y-1 hover:border-brand-hover transition-all">
             <div className="flex items-center justify-between text-xs text-text-tertiary mb-1">
-              <span>Active Queue</span>
+              <span>Queue</span>
               <Inbox className="w-4 h-4 text-brand-primary" />
             </div>
-            <div className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">1,284</div>
-            <span className="text-[11px] text-state-success font-medium">↑ 14% triage velocity</span>
+            <div className="text-sm font-bold text-text-primary tracking-tight">One-click claim</div>
+            <span className="text-[11px] text-text-tertiary">A second claim on the same ticket is rejected by the database.</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-brand-surface/80 border border-brand-border hover:-translate-y-1 hover:border-brand-hover transition-all">
             <div className="flex items-center justify-between text-xs text-text-tertiary mb-1">
-              <span>Avg First Response</span>
+              <span>Thread</span>
               <Clock className="w-4 h-4 text-state-info" />
             </div>
-            <div className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">11m 42s</div>
-            <span className="text-[11px] text-state-info font-medium">96.8% within SLA target</span>
+            <div className="text-sm font-bold text-text-primary tracking-tight">Public and internal</div>
+            <span className="text-[11px] text-text-tertiary">Internal notes share the thread but never reach the customer query.</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-brand-surface/80 border border-brand-border hover:-translate-y-1 hover:border-brand-hover transition-all">
             <div className="flex items-center justify-between text-xs text-text-tertiary mb-1">
-              <span>CSAT Score</span>
-              <Star className="w-4 h-4 text-state-warning text-state-warning" />
+              <span>QA</span>
+              <Star className="w-4 h-4 text-state-warning" />
             </div>
-            <div className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">98.6%</div>
-            <span className="text-[11px] text-state-warning font-medium">4.93 / 5.0 QA score</span>
+            <div className="text-sm font-bold text-text-primary tracking-tight">Manager rating</div>
+            <span className="text-[11px] text-text-tertiary">Only a manager can grade a resolved ticket; agents cannot.</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-brand-surface/80 border border-brand-border hover:-translate-y-1 hover:border-brand-hover transition-all">
             <div className="flex items-center justify-between text-xs text-text-tertiary mb-1">
-              <span>SLA Compliance</span>
+              <span>Staff</span>
               <CheckCircle2 className="w-4 h-4 text-state-success" />
             </div>
-            <div className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">99.8%</div>
-            <span className="text-[11px] text-state-success font-medium">Zero breaches this month</span>
+            <div className="text-sm font-bold text-text-primary tracking-tight">Deactivation</div>
+            <span className="text-[11px] text-text-tertiary">Deactivating an agent returns their open tickets to the queue.</span>
           </div>
         </div>
 

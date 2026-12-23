@@ -86,26 +86,26 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Social Proof Logos Bar */}
+      {/* What this demo is built with */}
       <div className="mt-12 sm:mt-16 pt-8 border-t border-brand-border">
         <p className="text-[11px] sm:text-xs font-semibold text-text-tertiary uppercase tracking-widest mb-6">
-          Powering Support Operations for Global High-Growth Companies
+          Built with the stack this project actually uses
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-14 opacity-70 grayscale hover:grayscale-0 transition-all">
+        <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-14 opacity-80">
           <span className="font-extrabold text-base sm:text-xl text-text-secondary tracking-tight flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-brand-primary" /> ACME Corp
+            <span className="w-2.5 h-2.5 rounded-full bg-brand-primary" /> React 19 portal
           </span>
           <span className="font-extrabold text-base sm:text-xl text-text-secondary tracking-tight flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-state-success" /> NovaPay Global
+            <span className="w-2.5 h-2.5 rounded-full bg-state-success" /> Angular 18 workspace
           </span>
           <span className="font-extrabold text-base sm:text-xl text-text-secondary tracking-tight flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-state-info" /> CloudScale Inc
+            <span className="w-2.5 h-2.5 rounded-full bg-state-info" /> Supabase PostgreSQL
           </span>
           <span className="font-extrabold text-base sm:text-xl text-text-secondary tracking-tight flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-state-warning" /> HyperSync AI
+            <span className="w-2.5 h-2.5 rounded-full bg-state-warning" /> Row-Level Security
           </span>
           <span className="font-extrabold text-base sm:text-xl text-text-secondary tracking-tight flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-state-danger" /> DevFlow HQ
+            <span className="w-2.5 h-2.5 rounded-full bg-state-danger" /> PL/pgSQL RPCs
           </span>
         </div>
       </div>

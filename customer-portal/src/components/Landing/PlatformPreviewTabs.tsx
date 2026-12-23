@@ -50,19 +50,19 @@ export function PlatformPreviewTabs({
     return (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-5 rounded-2xl bg-brand-surface/80 border border-brand-border space-y-2 hover:-translate-y-1 hover:border-brand-hover transition-all">
-          <span className="text-xs text-text-tertiary font-medium">First Contact Resolution (FCR)</span>
-          <div className="text-2xl font-bold text-state-success">88.4%</div>
-          <p className="text-xs text-text-tertiary">Issues resolved in first customer interaction.</p>
+          <span className="text-xs text-text-tertiary font-medium">Urgent priority target</span>
+          <div className="text-2xl font-bold text-state-success">15 min</div>
+          <p className="text-xs text-text-tertiary">The response window the workspace shows for urgent tickets.</p>
         </div>
         <div className="p-5 rounded-2xl bg-brand-surface/80 border border-brand-border space-y-2 hover:-translate-y-1 hover:border-brand-hover transition-all">
-          <span className="text-xs text-text-tertiary font-medium">SLA Compliance Rate</span>
-          <div className="text-2xl font-bold text-brand-primary">99.8%</div>
-          <p className="text-xs text-text-tertiary">High & Urgent tickets handled within 15 min.</p>
+          <span className="text-xs text-text-tertiary font-medium">High priority target</span>
+          <div className="text-2xl font-bold text-brand-primary">2 hours</div>
+          <p className="text-xs text-text-tertiary">Medium runs to 4 hours, low to 24 hours.</p>
         </div>
         <div className="p-5 rounded-2xl bg-brand-surface/80 border border-brand-border space-y-2 hover:-translate-y-1 hover:border-brand-hover transition-all">
-          <span className="text-xs text-text-tertiary font-medium">Staff Workload Balance</span>
-          <div className="text-2xl font-bold text-state-warning">Optimal (1:4)</div>
-          <p className="text-xs text-text-tertiary">Average active tickets per engineer.</p>
+          <span className="text-xs text-text-tertiary font-medium">QA audit</span>
+          <div className="text-2xl font-bold text-state-warning">1 to 5</div>
+          <p className="text-xs text-text-tertiary">Managers rate every resolved ticket and add written coaching.</p>
         </div>
       </div>
     )
