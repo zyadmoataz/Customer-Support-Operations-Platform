@@ -19,8 +19,6 @@ export function HeroSection() {
       >
         <span className="w-2 h-2 rounded-full bg-state-success animate-pulse flex-shrink-0" />
         <span className="flex items-center gap-1"><Sparkles className="w-3 h-3 text-brand-primary" /> Next-Gen Operations Platform</span>
-        <span className="hidden xs:inline sm:inline text-text-muted">•</span>
-        <span className="text-text-secondary flex items-center gap-1"><Shield className="w-3 h-3 text-state-success" /> SOC 2 Certified</span>
       </motion.div>
 
       {/* Hero Headline */}

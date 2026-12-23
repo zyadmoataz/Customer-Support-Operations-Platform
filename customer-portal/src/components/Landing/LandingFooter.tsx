@@ -56,8 +56,7 @@ export function LandingFooter() {
             <ul className="space-y-2.5">
               <li><a href="#platform-preview" className="hover:text-text-primary transition-colors flex items-center gap-1 group"><span>Resolution Desk</span><ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity text-brand-primary" /></a></li>
               <li><a href="#features" className="hover:text-text-primary transition-colors flex items-center gap-1 group"><span>Triage Automation</span><ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity text-brand-primary" /></a></li>
-              <li><a href="#metrics" className="hover:text-text-primary transition-colors flex items-center gap-1 group"><span>Impact & Analytics</span><ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity text-brand-primary" /></a></li>
-              <li><a href="#pricing" className="hover:text-text-primary transition-colors flex items-center gap-1 group"><span>Tiered Pricing</span><ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity text-brand-primary" /></a></li>
+              <li><a href="#metrics" className="hover:text-text-primary transition-colors flex items-center gap-1 group"><span>What is enforced</span><ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity text-brand-primary" /></a></li>
             </ul>
           </div>
 
@@ -74,12 +73,12 @@ export function LandingFooter() {
 
           {/* Column 3: Trust & Compliance */}
           <div className="space-y-3.5">
-            <h4 className="font-bold text-text-primary uppercase tracking-wider text-[11px]">Trust & Security</h4>
+            <h4 className="font-bold text-text-primary uppercase tracking-wider text-[11px]">What is enforced</h4>
             <ul className="space-y-2.5">
-              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-brand-primary flex-shrink-0" /><span>SOC 2 Type II Certified</span></li>
-              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-success flex-shrink-0" /><span>Row-Level Security (RLS)</span></li>
-              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-info flex-shrink-0" /><span>ISO 27001 Compliant</span></li>
-              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-warning flex-shrink-0" /><span>GDPR & CCPA Ready</span></li>
+              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-brand-primary flex-shrink-0" /><span>Row-Level Security on every table</span></li>
+              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-success flex-shrink-0" /><span>Seeded demo data only</span></li>
+              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-info flex-shrink-0" /><span>Role-checked PL/pgSQL RPCs</span></li>
+              <li className="flex items-center gap-1.5 text-text-secondary"><Shield className="w-3.5 h-3.5 text-state-warning flex-shrink-0" /><span>Access-model tests in CI</span></li>
             </ul>
           </div>
         </div>

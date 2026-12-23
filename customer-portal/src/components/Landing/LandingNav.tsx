@@ -21,8 +21,7 @@ export function LandingNav() {
   const navLinks = [
     { id: 'platform-preview', label: 'Product' },
     { id: 'features', label: 'Capabilities' },
-    { id: 'metrics', label: 'Impact' },
-    { id: 'pricing', label: 'Pricing' },
+    { id: 'metrics', label: 'What is enforced' },
     { id: 'faq', label: 'FAQ' },
   ]
 
