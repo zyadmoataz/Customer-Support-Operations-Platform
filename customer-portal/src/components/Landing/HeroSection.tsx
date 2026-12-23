@@ -18,7 +18,7 @@ export function HeroSection() {
         className="inline-flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-brand-surface/90 border border-brand-hover text-brand-primary text-[11px] sm:text-xs font-semibold mb-6 shadow-glow max-w-full"
       >
         <span className="w-2 h-2 rounded-full bg-state-success animate-pulse flex-shrink-0" />
-        <span className="flex items-center gap-1"><Sparkles className="w-3 h-3 text-brand-primary" /> Next-Gen Operations Platform</span>
+        <span className="flex items-center gap-1"><Sparkles className="w-3 h-3 text-brand-primary" /> React portal + Angular workspace, one schema</span>
       </motion.div>
 
       {/* Hero Headline */}
@@ -28,9 +28,9 @@ export function HeroSection() {
         transition={{ duration: 0.5, delay: 0.1 }}
         className="text-3xl sm:text-5xl lg:text-7xl font-extrabold text-text-primary tracking-tight leading-[1.12]"
       >
-        Transform Customer Inquiries Into <br className="hidden sm:inline" />
+        Support operations where the permissions live in <br className="hidden sm:inline" />
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary via-brand-accent to-state-success">
-          Seamless Operational Clarity.
+          the database, not the UI.
         </span>
       </motion.h1>
 
@@ -41,7 +41,9 @@ export function HeroSection() {
         transition={{ duration: 0.5, delay: 0.2 }}
         className="mt-4 sm:mt-6 text-text-secondary text-xs sm:text-base lg:text-lg max-w-3xl mx-auto leading-relaxed font-normal"
       >
-        The unified customer support operations platform connecting end-users, support agents, and operations managers. Triage requests in seconds, protect enterprise SLAs, and deliver 5-star resolutions.
+        Two frontends on one Postgres schema: a React customer portal and an Angular staff workspace.
+        Customers see only their own tickets and the public replies on them; agents and managers work the
+        queue behind row-level security policies and role-checked stored procedures.
       </motion.p>
 
       {/* CTA Buttons */}
