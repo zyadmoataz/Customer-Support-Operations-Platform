@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Headphones, CheckCircle2, Shield, Sparkles } from 'lucide-react'
+import { ArrowRight, Headphones, CheckCircle2, Sparkles } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 export function HeroSection() {
