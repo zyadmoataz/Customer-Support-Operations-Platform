@@ -80,7 +80,7 @@ export function HeroSection() {
         </div>
         <div className="flex items-center gap-1.5">
           <CheckCircle2 className="w-4 h-4 text-state-success flex-shrink-0" />
-          <span>Instant Setup in &lt; 2 Minutes</span>
+          <span>Seeded demo accounts included</span>
         </div>
       </div>
 
