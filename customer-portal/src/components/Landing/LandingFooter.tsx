@@ -29,14 +29,6 @@ export function LandingFooter() {
               Customer Operations Reimagined. The mission-critical infrastructure connecting end-customers, frontline support agents, and operations managers.
             </p>
 
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-state-success-bg text-state-success border border-state-success text-[11px] font-semibold">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-state-success opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-state-success" />
-              </span>
-              <span>All Systems Operational • 99.99% SLA Uptime</span>
-            </div>
-
             <div className="flex items-center gap-3 pt-2">
               <span className="p-2 rounded-xl bg-brand-surface border border-brand-border text-text-tertiary hover:text-text-primary hover:border-brand-subtle transition-all cursor-pointer">
                 <Globe className="w-4 h-4" />
