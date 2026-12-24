@@ -20,9 +20,6 @@ export function CtaBanner() {
           <h2 className="text-3xl sm:text-5xl font-extrabold text-text-primary tracking-tight leading-tight">
             Start Delivering World-Class Customer Support Today.
           </h2>
-          <p className="text-sm sm:text-base text-text-secondary mt-4 max-w-2xl mx-auto leading-relaxed">
-            Join thousands of modern support teams who resolved customer tickets 4x faster with OptimaSupport.
-          </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
